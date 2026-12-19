@@ -10,6 +10,8 @@ we really like the 80's and new wave music. Here's a list of stuff we listen to:
 
 we also love movies! i won't list any of the movies we've seen since most of it is on our letterboxd: https://letterboxd.com/nautlilus/ but yeah!!!!
 
+![](https://64.media.tumblr.com/65710ad5e61b5da4ea391f1ebd213ed1/f33636cef9564e3f-25/s100x200/d09b58bea22d6aaa04fb75e7efb57e6fe039ceef.gifv)
+
 more info on strawpage ok yeah also our discord is @dolbytism if you want to talk to us!
 
-![](https://64.media.tumblr.com/3c79985a2382601100f827c932e8c946/6278038049921ce2-2b/s1280x1920/017cecb145b6e765d3bb0b70a931861b485226f5.pnj)
+
