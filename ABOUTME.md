@@ -15,4 +15,4 @@
 ```diff
  more info on strawpage ok yeah also our discord is @dolbytism if you want to talk to us!
 ```
-![](https://64.media.tumblr.com/65710ad5e61b5da4ea391f1ebd213ed1/f33636cef9564e3f-25/s100x200/d09b58bea22d6aaa04fb75e7efb57e6fe039ceef.gifv)
+![](https://media.giphy.com/media/LsUCAxsHs056AowmC3/giphy.gif)
