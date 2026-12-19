@@ -4,7 +4,7 @@ hellooo! We're collectively known as just "dolbytism sys" or tom so you may use 
 
 we really like the 80's and new wave music. Here's a list of stuff we listen to: Kate bush, thompson twins, john forster, who's who, the human league, devo, oingo boingo, lene lovich, thomas dolby, klaus nomi, kraftwerk, the monkees, the beatles, the pet shop boys, weird al, the smiths, yoko ono, the cure, adam ant, they might be giants, xray spex, billy idol, david bowie, prefab sprout, the b-52's, duran duran, depeche mode, gary numan, talking heads, the psychedelic furs, kajagoogoo, joy division, new order, tom lehrer, and much more which you can probably look for on here: https://www.last.fm/user/acidicwaste
 
-![](https://64.media.tumblr.com/e1760836cb296aaa013b8369bd066b43/922dd50f16f9fc88-5d/s250x400/a0f976051847b45dd0e6d44a1e590ed50d4c34e6.gifv) ![](https://64.media.tumblr.com/ae98b6f8880caedbe6e847241b9dce20/922dd50f16f9fc88-31/s250x400/33453e6e02e0dd7c957c767b9f6d2bfed6aa88bd.gifv) ![](https://64.media.tumblr.com/7ed217c5cf0cd83c50b0b1163a88bce9/922dd50f16f9fc88-20/s250x400/5a99ac54961ddc0b1e3fdc5b9274d2f0832f86f2.jpg)
+![](https://64.media.tumblr.com/e1760836cb296aaa013b8369bd066b43/922dd50f16f9fc88-5d/s250x400/a0f976051847b45dd0e6d44a1e590ed50d4c34e6.gifv) ![](https://64.media.tumblr.com/bf9fb381096097e3f57649599fcc0285/922dd50f16f9fc88-6f/s100x200/599606946520aef86c0c6ae66a188ce7c2cd3048.gifv) ![](https://64.media.tumblr.com/7ed217c5cf0cd83c50b0b1163a88bce9/922dd50f16f9fc88-20/s250x400/5a99ac54961ddc0b1e3fdc5b9274d2f0832f86f2.jpg)
 
 we also love movies! i won't list any of the movies we've seen since most of it is on our letterboxd: https://letterboxd.com/nautlilus/ but yeah!!!!
 
