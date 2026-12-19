@@ -1,4 +1,4 @@
-![](https://64.media.tumblr.com/d28d228699528ca129a3e36c5dfb5a27/922dd50f16f9fc88-a0/s250x400/57e3854cf8d17a87b2dd82a4ba056773c6709b74.jpg)
+![](https://64.media.tumblr.com/d28d228699528ca129a3e36c5dfb5a27/922dd50f16f9fc88-a0/s250x400/57e3854cf8d17a87b2dd82a4ba056773c6709b74.jpg) ![](https://64.media.tumblr.com/d28d228699528ca129a3e36c5dfb5a27/922dd50f16f9fc88-a0/s250x400/57e3854cf8d17a87b2dd82a4ba056773c6709b74.jpg) ![](https://64.media.tumblr.com/d28d228699528ca129a3e36c5dfb5a27/922dd50f16f9fc88-a0/s250x400/57e3854cf8d17a87b2dd82a4ba056773c6709b74.jpg)
 
 hellooo! We're collectively known as just "dolbytism sys" or tom so you may use those names if you don't know who's fronting. klaus, zachary, stanley, the creature, and herbert front the most often. We'll probably just be roaming random areas (not a b-52's reference i promise) or afk at spawn and listening to music so whispering to interact is probably the best option
 
