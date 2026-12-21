@@ -41,7 +41,6 @@ dni proshippers , homophobes , endogenic systems , true crime community , hazbin
 
 my friends , the beatles , the monkees , re-animator , doctor who , thomas dolby , klaus nomi , the smiths , the cure , lisa frankenstein , kraftwerk , weird 80s movies , john waters , monty python and the holy grail , weird al , oingo boingo , devo , new wave music , science , art , history , physical media, david bowie , adam ant , saw , the princess bride , snoopy , classic literature (especially oscar wilde) , and will wood .
   </details>
-[](https://spotify-github-profile.kittinanx.com/api/view?uid=31d7yvxvop5a44bu5y7f2vypelvm&cover_image=true&theme=natemoo-re&border_radius=15&bar_color=53b14f)
   
 <img src="https://64.media.tumblr.com/5e756e4b4602d5dc6150d85a71a599f0/c90d7ecb2aaf8dca-98/s500x750/e568b2c3df2b522160096b80bdc046a2922b2185.gifv" alt="Alt Text" width="1000" height="10"> 
 
