@@ -32,7 +32,7 @@ hello ! we are an osdd system . we usually reside in the beatles area close to s
  <details>
  <summary> ☆ DNI </summary>
 
-dni proshippers , homophobes , endogenic systems , true crime community , hazbin hotel / helluva boss fans are on thin ice , if you are genuinely just an a-hole , darkshippers , radqueers , transphobes , racists , ableists , zionists , christians are on thin ice too (mostly if you are conservative and christian) , boy george supporters , and toxic yumeshippers .
+DNI - homophobic , transphobic , non-traumagenic system , trump supporters , ice supporters , anti-abortion , ai supporters , zionists , racist , facist , ableist , you believe that people can be punk and maga , anti neo pronouns , people who fake their age , rude people , you think that terrible things that are going on in the world are just trends , melanie martinez supporters , boy george supporters (he's a zionist, he supports ai, and he tried to kidnap someone) , true crime community , toxic yumeshippers , rpf yumeshippers (those are real people) , and if you are under the age of 14 or over the age of 30
   </details>
 
    <div align="left">
