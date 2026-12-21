@@ -37,7 +37,7 @@ DNI - homophobic , transphobic , non-traumagenic system , trump supporters , ice
 
    <div align="left">
  <details>
- <summary> ☆ LIKES ────────────────────────────────────────────────────────────────────────── </summary>
+ <summary> ☆ LIKES ─────────────────────────────────────────────────────── </summary>
 
 **TV** - the monkees , square pegs , the princess bride , monty python & the holy grail , twin peaks , rockula , horrible histories , ghosts , psych , the shining , doctor who , house m.d. , cabaret , pee-wee , ferris bueller's day off , the simpsons , love bites, + much more
 
