@@ -20,7 +20,7 @@ hyperfixated on <ins> klaus nomi </ins> .  <img width="20" height="20" alt="imag
 ` ❛❛ I am the son and the heir of... nothing in particular  ❜❜ `
 
 
-<img width="130" height="70" alt="image" src="https://64.media.tumblr.com/1a68a2f2b48c3e4dfd52d1f8e40e1905/e69ec36bfe9d1027-92/s250x400/c4f839dce117ca1cb776b15c1092cd9a7b4436df.gifv" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/da8d808c85c1e9b0593a9d9290f89ec5/75e1970698d520db-0c/s100x200/377f648cb3df642a7e5f8817da8f2781f0121ae0.gifv" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/1a68a2f2b48c3e4dfd52d1f8e40e1905/e69ec36bfe9d1027-92/s250x400/c4f839dce117ca1cb776b15c1092cd9a7b4436df.gifv" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/da8d808c85c1e9b0593a9d9290f89ec5/75e1970698d520db-0c/s100x200/377f648cb3df642a7e5f8817da8f2781f0121ae0.gifv" />
+<img width="130" height="70" alt="image" src="https://64.media.tumblr.com/1a68a2f2b48c3e4dfd52d1f8e40e1905/e69ec36bfe9d1027-92/s250x400/c4f839dce117ca1cb776b15c1092cd9a7b4436df.gifv" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/da8d808c85c1e9b0593a9d9290f89ec5/75e1970698d520db-0c/s100x200/377f648cb3df642a7e5f8817da8f2781f0121ae0.gifv" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/ea818ce541a8d2243bb64a7a88077e39/533a874e58d22577-24/s100x200/a0f989678c44098c490b4402464d2ae99ce08602.pnj" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/da8d808c85c1e9b0593a9d9290f89ec5/75e1970698d520db-0c/s100x200/377f648cb3df642a7e5f8817da8f2781f0121ae0.gifv" />
  <div align="left">
  <details>
  <summary> ☆ BYI ─────────────────────────────────────────────────────── </summary>
