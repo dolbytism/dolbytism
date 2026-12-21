@@ -23,21 +23,21 @@ hyperfixated on <ins> klaus nomi </ins> .  <img width="20" height="20" alt="imag
 <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/1a68a2f2b48c3e4dfd52d1f8e40e1905/e69ec36bfe9d1027-92/s250x400/c4f839dce117ca1cb776b15c1092cd9a7b4436df.gifv" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/da8d808c85c1e9b0593a9d9290f89ec5/75e1970698d520db-0c/s100x200/377f648cb3df642a7e5f8817da8f2781f0121ae0.gifv" />
  <div align="left">
  <details>
- <summary> ☆ BYI </summary>
+ <summary> ☆ BYI ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ </summary>
 
 hello ! we are an osdd system . we usually reside in the beatles area close to spawn since we have a few friends there . we have many interests & most of them are in our strawpage . interact with caution towards us at all times . we may be kind of jokingly rude since we like to tease our friends . you are open to C+H with us unless its specified not to do so in our name . we also are a frequent infodumper & love to talk about our interests and try to get other people interested in what we like .
   </details>
 
    <div align="left">
  <details>
- <summary> ☆ DNI </summary>
+ <summary> ☆ DNI ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ </summary>
 
 DNI - homophobic , transphobic , non-traumagenic system , trump supporters , ice supporters , anti-abortion , ai supporters , zionists , racist , facist , ableist , you believe that people can be punk and maga , anti neo pronouns , people who fake their age , rude people , you think that terrible things that are going on in the world are just trends , melanie martinez supporters , boy george supporters (he's a zionist, he supports ai, and he tried to kidnap someone) , true crime community , toxic yumeshippers , rpf yumeshippers (those are real people) , and if you are under the age of 14 or over the age of 30
   </details>
 
    <div align="left">
  <details>
- <summary> ☆ LIKES </summary>
+ <summary> ☆ LIKES ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ </summary>
 
 **TV** - the monkees , square pegs , the princess bride , monty python & the holy grail , twin peaks , rockula , horrible histories , ghosts , psych , the shining , doctor who , house m.d. , cabaret , pee-wee , ferris bueller's day off , the simpsons , love bites, + much more
 
