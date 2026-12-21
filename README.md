@@ -9,7 +9,7 @@
                
 　　　　　　　　tommy   ┈┈   dolbytism sys
               
-　　　　　　　　hyperfixated on klaus nomi
+　　　　　　　　hyperfixated on klaus nomi .  <img width="20" height="20" alt="image" src="https://64.media.tumblr.com/b0cb81b5aa1843ac1bd578edf783652a/9fca6ec2d85c4a42-95/s75x75_c1/19a804ee9944d36cb71771698a9a1c057d72bd6f.gifv" /> 
                 
 　　　　　　　　17yo　+ audhd + osdd + enfp
 
