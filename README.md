@@ -20,7 +20,7 @@
 　　　　　　　　` ❛❛ Then take the consequences! ❜❜ `
 
 
-　　　　　　　　<img width="130" height="70" alt="image" src="https://64.media.tumblr.com/1a68a2f2b48c3e4dfd52d1f8e40e1905/e69ec36bfe9d1027-92/s250x400/c4f839dce117ca1cb776b15c1092cd9a7b4436df.gifv" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/1a68a2f2b48c3e4dfd52d1f8e40e1905/e69ec36bfe9d1027-92/s250x400/c4f839dce117ca1cb776b15c1092cd9a7b4436df.gifv" />
+　　　　　　　　<img width="130" height="70" alt="image" src="https://64.media.tumblr.com/1a68a2f2b48c3e4dfd52d1f8e40e1905/e69ec36bfe9d1027-92/s250x400/c4f839dce117ca1cb776b15c1092cd9a7b4436df.gifv" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/da8d808c85c1e9b0593a9d9290f89ec5/75e1970698d520db-0c/s100x200/377f648cb3df642a7e5f8817da8f2781f0121ae0.gifv" />
 
 
 <img src="https://64.media.tumblr.com/5e756e4b4602d5dc6150d85a71a599f0/c90d7ecb2aaf8dca-98/s500x750/e568b2c3df2b522160096b80bdc046a2922b2185.gifv" alt="Alt Text" width="1000" height="10">
