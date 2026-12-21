@@ -39,7 +39,14 @@ dni proshippers , homophobes , endogenic systems , true crime community , hazbin
  <details>
  <summary> ☆ LIKES </summary>
 
-my friends , the beatles , the monkees , re-animator , doctor who , thomas dolby , klaus nomi , the smiths , the cure , lisa frankenstein , kraftwerk , weird 80s movies , john waters , monty python and the holy grail , weird al , oingo boingo , devo , new wave music , science , art , history , physical media, david bowie , adam ant , saw , the princess bride , snoopy , classic literature (especially oscar wilde) , and will wood .
+**TV** - the monkees , square pegs , the princess bride , monty python & the holy grail , twin peaks , rockula , horrible histories , ghosts , psych , the shining , doctor who , house m.d. , cabaret , pee-wee , ferris bueller's day off , the simpsons , love bites, + much more
+
+**MUSIC** - the beatles , the monkees , thomas dolby , oingo boingo , john forster , adam ant , devo , weird al , huht (history teacher's band!!) , jake hardman , klaus nomi ( i like him a lot he's very cool and everyone should listen to klaus nomi atleast once in their life), howard jones , kraftwerk , bob dylan , the smiths , talking heads + a LOT more i listen to way too much music 
+
+**LITERATURE** - the picture of dorian gray , 1984 , maurice , another country , a clockwork orange , re-animator , the strange case of dr. jekyll and mr. hyde , romeo & juliet , the tragedy of julius caesar , to kill a mockingbird , and then there were none , the giver 
+
+**PEOPLE** - oscar wilde , ivor novello , jeffery combs , cary elwes , harold lloyd , peter tork , ringo starr , alan myers , mike bacich , thomas dolby , karl bartos , weird al , klaus nomi , adam ant , alan cumming , paul reubens , malcolm mcdowell , larry rickard , matt smith , peter capaldi , colin baker , david sylvian , tim curry , david lynch , david byrne , john waters
+
   </details>
   
 <img src="https://64.media.tumblr.com/5e756e4b4602d5dc6150d85a71a599f0/c90d7ecb2aaf8dca-98/s500x750/e568b2c3df2b522160096b80bdc046a2922b2185.gifv" alt="Alt Text" width="1000" height="10"> 
