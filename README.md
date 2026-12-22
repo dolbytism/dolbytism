@@ -25,7 +25,7 @@ hyperfixated on <ins> klaus nomi </ins> .  <img width="20" height="20" alt="imag
  <details>
  <summary> ☆ BYI ─────────────────────────────────────────────────────── </summary>
 
-hello ! we are an osdd system . we usually reside in the beatles area close to spawn since we have a few friends there . we have many interests & most of them are in our strawpage . interact with caution towards us at all times . we may be kind of jokingly rude since we like to tease our friends . you are open to C+H with us unless its specified not to do so in our name . we also are a frequent infodumper & love to talk about our interests and try to get other people interested in what we like .
+this is mostly used for ponytown but i'm using it for an introduction thingy while i finish my new strawpage. hello ! we are an osdd system . we usually reside in the beatles area close to spawn since we have a few friends there . we have many interests & most of them are in our strawpage . interact with caution towards us at all times . we may be kind of jokingly rude since we like to tease our friends . you are open to C+H with us unless its specified not to do so in our name . we also are a frequent infodumper & love to talk about our interests and try to get other people interested in what we like .
   </details>
 
    <div align="left">
