@@ -28,7 +28,8 @@ hyperfixated on <ins> ant man </ins> .  <img width="20" height="20" alt="image" 
  <summary> ☆ BYI ─────────────────────────────────────────────────────── </summary>
 
 this is mostly used for ponytown but i'm using it for an introduction thingy while i finish my new strawpage. hello ! we are an osdd system . we usually reside in the beatles area close to spawn since we have a few friends there . we have many interests & most of them are in our strawpage . interact with caution towards us at all times . we may be kind of jokingly rude since we like to tease our friends . you are open to C+H with us unless its specified not to do so in our name . we also are a frequent infodumper & love to talk about our interests and try to get other people interested in what we like .
-![]()
+
+![](https://64.media.tumblr.com/12cde437a7470f264bdc4ff1ac0c500e/45067d565543707e-db/s500x750/f6ec3c90a74b9ce3cf60661bad6502420d570a7a.gifv)
   </details>
 
    <div align="left">
