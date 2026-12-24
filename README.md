@@ -10,7 +10,7 @@
                
 **tommy**   ┈┈   dolbytism sys   ┈┈   f ; klaus , todd , tom , clive
               
-hyperfixated on <ins> klaus nomi </ins> .  <img width="20" height="20" alt="image" src="https://64.media.tumblr.com/b0cb81b5aa1843ac1bd578edf783652a/9fca6ec2d85c4a42-95/s75x75_c1/19a804ee9944d36cb71771698a9a1c057d72bd6f.gifv" />  &     special interest is thomas dolby + new wave music
+hyperfixated on <ins> klaus nomi </ins> .  <img width="20" height="20" alt="image" src="https://64.media.tumblr.com/06592d6d886110bca0ece57e52df9300/0f1dd797b5574c42-fc/s75x75_c1/b63d5e0c5531bbafd92a715baaacb9532d5b2372.gifv" />  &     special interest is thomas dolby + new wave music
                 
 17*yo*　+ audhd + osdd + enfp + cinephile + selfshipper + system + geeky & awkward
 
