@@ -28,6 +28,7 @@ hyperfixated on <ins> ant man </ins> .  <img width="20" height="20" alt="image" 
  <summary> ☆ BYI ─────────────────────────────────────────────────────── </summary>
 
 this is mostly used for ponytown but i'm using it for an introduction thingy while i finish my new strawpage. hello ! we are an osdd system . we usually reside in the beatles area close to spawn since we have a few friends there . we have many interests & most of them are in our strawpage . interact with caution towards us at all times . we may be kind of jokingly rude since we like to tease our friends . you are open to C+H with us unless its specified not to do so in our name . we also are a frequent infodumper & love to talk about our interests and try to get other people interested in what we like .
+![]()
   </details>
 
    <div align="left">
@@ -35,7 +36,8 @@ this is mostly used for ponytown but i'm using it for an introduction thingy whi
  <summary> ☆ DNI ─────────────────────────────────────────────────────── </summary>
 
 DNI - homophobic , transphobic , non-traumagenic system , trump supporters , ice supporters , anti-abortion , ai supporters , zionists , racist , facist , ableist , you believe that people can be punk and maga , anti neo pronouns , people who fake their age , rude people , you think that terrible things that are going on in the world are just trends , melanie martinez supporters , boy george supporters (he's a zionist, he supports ai, and he tried to kidnap someone) , true crime community , toxic yumeshippers , rpf yumeshippers (those are real people) , and if you are under the age of 14 or over the age of 30
-  </details>
+![]()
+</details>
 
    <div align="left">
  <details>
@@ -48,7 +50,7 @@ DNI - homophobic , transphobic , non-traumagenic system , trump supporters , ice
 **LITERATURE** - the picture of dorian gray , 1984 , maurice , another country , a clockwork orange , re-animator , the strange case of dr. jekyll and mr. hyde , romeo & juliet , the tragedy of julius caesar , to kill a mockingbird , and then there were none , the giver 
 
 **PEOPLE** - oscar wilde , ivor novello , jeffery combs , cary elwes , harold lloyd , peter tork , ringo starr , alan myers , mike bacich , thomas dolby , karl bartos , weird al , klaus nomi , adam ant , alan cumming , paul reubens , malcolm mcdowell , larry rickard , matt smith , peter capaldi , colin baker , david sylvian , tim curry , david lynch , david byrne , john waters
-
+![]()
   </details>
   
 <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0757.gif" alt="Alt Text" width="1000" height="10"> 
