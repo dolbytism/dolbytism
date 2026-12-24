@@ -2,7 +2,7 @@
 
  <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0755.png" alt="Alt Text" width="150" height="210" align="left"> 
 
- ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=dolbytism.dolbytism)
+ ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=dolbytism.READMEm&left_color=red&right_color=grey)
  
  ` ❛❛ I am the son and the heir of a shyness that is criminally vulgar ❜❜ `
       
