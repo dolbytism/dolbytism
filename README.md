@@ -15,7 +15,7 @@ hyperfixated on <ins> klaus nomi </ins> .  <img width="20" height="20" alt="imag
 
 
 
-[strawpage](https://dolby.straw.page) 　[discord](https://discord.com/users/931725601931427911) 　[letterboxd](https://letterboxd.com/nautlilus/)
+[strawpage](https://dolby.straw.page) 　[discord](https://discord.com/users/931725601931427911) 　[atabook](https://dolbytism.atabook.org)
 
 ` ❛❛ I am the son and the heir of... nothing in particular  ❜❜ `
 
