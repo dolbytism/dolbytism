@@ -1,6 +1,6 @@
 <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0757.gif" alt="Alt Text" width="1000" height="10">
 
- <img src="https://cdn.discordapp.com/attachments/1582850860487016501/1584357729580089446/IMG_0664.png?ex=6b29bb9e&is=6b286a1e&hm=d77cf6783156b9321d70e719e499adb3a7cff4e7d31488540905c0528f02878f&" alt="Alt Text" width="200" height="480" align="left"> 
+ <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0755.png" alt="Alt Text" width="200" height="480" align="left"> 
 
  
  ` ❛❛ I am the son and the heir of a shyness that is criminally vulgar ❜❜ `
