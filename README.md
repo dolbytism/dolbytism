@@ -37,21 +37,23 @@ this is mostly used for ponytown but i'm using it for an introduction thingy whi
  <summary> ☆ DNI ─────────────────────────────────────────────────────── </summary>
 
 DNI - homophobic , transphobic , non-traumagenic system , trump supporters , ice supporters , anti-abortion , ai supporters , zionists , racist , facist , ableist , you believe that people can be punk and maga , anti neo pronouns , people who fake their age , rude people , you think that terrible things that are going on in the world are just trends , melanie martinez supporters , boy george supporters (he's a zionist, he supports ai, and he tried to kidnap someone) , true crime community , toxic yumeshippers , rpf yumeshippers (those are real people) , and if you are under the age of 14 or over the age of 30
-![]()
+
+![](https://64.media.tumblr.com/3754d197ed38958b822a6287bdee7271/43078364c0086c1d-c2/s540x810/00214235e131fd7999590166be53648717819f32.gifv)
 </details>
 
    <div align="left">
  <details>
  <summary> ☆ LIKES ─────────────────────────────────────────────────────── </summary>
 
-**TV** - the monkees , square pegs , the princess bride , monty python & the holy grail , twin peaks , rockula , horrible histories , ghosts , psych , the shining , doctor who , house m.d. , cabaret , pee-wee , ferris bueller's day off , the simpsons , love bites, + much more
+**TV** - the monkees , square pegs , the princess bride , monty python & the holy grail , twin peaks , rockula , horrible histories , ghosts , psych , the shining , doctor who , house m.d. , cabaret , pee-wee , ferris bueller's day off , the simpsons , love bites , anything marvel related but mostly the ant man movies , + much more
 
 **MUSIC** - the beatles , the monkees , thomas dolby , oingo boingo , john forster , adam ant , devo , weird al , huht (history teacher's band!!) , jake hardman , klaus nomi ( i like him a lot he's very cool and everyone should listen to klaus nomi atleast once in their life), howard jones , kraftwerk , bob dylan , the smiths , talking heads + a LOT more i listen to way too much music 
 
 **LITERATURE** - the picture of dorian gray , 1984 , maurice , another country , a clockwork orange , re-animator , the strange case of dr. jekyll and mr. hyde , romeo & juliet , the tragedy of julius caesar , to kill a mockingbird , and then there were none , the giver 
 
 **PEOPLE** - oscar wilde , ivor novello , jeffery combs , cary elwes , harold lloyd , peter tork , ringo starr , alan myers , mike bacich , thomas dolby , karl bartos , weird al , klaus nomi , adam ant , alan cumming , paul reubens , malcolm mcdowell , larry rickard , matt smith , peter capaldi , colin baker , david sylvian , tim curry , david lynch , david byrne , john waters
-![]()
+
+![](https://64.media.tumblr.com/5aa72c65d4c22e25b84bbb9fb6761f45/392eeba2e4ecaaf5-8d/s500x750/63c4bb398249a6c0500be14c764b8747217728ec.gifv)
   </details>
   
 <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0757.gif" alt="Alt Text" width="1000" height="10"> 
