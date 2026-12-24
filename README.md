@@ -1,6 +1,6 @@
 <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0757.gif" alt="Alt Text" width="1000" height="10">
 
- <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0755.png" alt="Alt Text" width="200" height="480" align="left"> 
+ <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0755.png" alt="Alt Text" width="150" height="210" align="left"> 
 
  
  ` ❛❛ I am the son and the heir of a shyness that is criminally vulgar ❜❜ `
