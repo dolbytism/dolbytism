@@ -1,4 +1,4 @@
-<img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0757.gif" alt="Alt Text" width="1000" height="10">
+<img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0778.png" alt="Alt Text" width="1000" height="500">
 
  <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0777.png" alt="Alt Text" width="210" height="210" align="left"> 
 
@@ -48,6 +48,6 @@ DNI - homophobic , transphobic , non-traumagenic system , trump supporters , ice
 ![](https://64.media.tumblr.com/5aa72c65d4c22e25b84bbb9fb6761f45/392eeba2e4ecaaf5-8d/s500x750/63c4bb398249a6c0500be14c764b8747217728ec.gifv)
   </details>
   
-<img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0757.gif" alt="Alt Text" width="1000" height="10"> 
+<img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0757.gif" alt="Alt Text" width="1000" height="500"> 
 
 
