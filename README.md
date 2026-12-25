@@ -5,7 +5,7 @@
 
  ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=dolbytism.READMEm&left_color=red&right_color=grey)
       
-✿　　dolbytism sys　　/　　17yo
+<p align="center"> ✿　　dolbytism sys　　/　　17yo
 ［ enfp ］　　🐜　　osdd.
 　⌞　ponytown's ant man!　　♡　　⌝
 
@@ -18,27 +18,27 @@
 
   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31d7yvxvop5a44bu5y7f2vypelvm&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=9d1515&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31d7yvxvop5a44bu5y7f2vypelvm&redirect=true)
 
- <div align="left">
+ <div align="center">
  <details>
- <summary> ☆ BYI ─────────────────────────────────────────────────────── </summary>
+ <summary> ☆ BYI </summary>
 
-this is mostly used for ponytown but i'm using it for an introduction thingy while i finish my new strawpage. hello ! we are an osdd system . we usually reside in the beatles area close to spawn since we have a few friends there . we have many interests & most of them are in our strawpage . interact with caution towards us at all times . we may be kind of jokingly rude since we like to tease our friends . you are open to C+H with us unless its specified not to do so in our name . we also are a frequent infodumper & love to talk about our interests and try to get other people interested in what we like .
+ this is mostly used for ponytown but i'm using it for an introduction thingy while i finish my new strawpage. hello ! we are an osdd system . we usually reside in the beatles area close to spawn since we have a few friends there . we have many interests & most of them are in our strawpage . interact with caution towards us at all times . we may be kind of jokingly rude since we like to tease our friends . you are open to C+H with us unless its specified not to do so in our name . we also are a frequent infodumper & love to talk about our interests and try to get other people interested in what we like .
 
 ![](https://64.media.tumblr.com/12cde437a7470f264bdc4ff1ac0c500e/45067d565543707e-db/s500x750/f6ec3c90a74b9ce3cf60661bad6502420d570a7a.gifv)
   </details>
 
-   <div align="left">
+   <div align="center">
  <details>
- <summary> ☆ DNI ─────────────────────────────────────────────────────── </summary>
+ <summary> ☆ DNI </summary>
 
 DNI - homophobic , transphobic , non-traumagenic system , trump supporters , ice supporters , anti-abortion , ai supporters , zionists , racist , facist , ableist , you believe that people can be punk and maga , anti neo pronouns , people who fake their age , rude people , you think that terrible things that are going on in the world are just trends , melanie martinez supporters , boy george supporters (he's a zionist, he supports ai, and he tried to kidnap someone) , true crime community , toxic yumeshippers , rpf yumeshippers (those are real people) , and if you are under the age of 14 or over the age of 30
 
 ![](https://64.media.tumblr.com/3754d197ed38958b822a6287bdee7271/43078364c0086c1d-c2/s540x810/00214235e131fd7999590166be53648717819f32.gifv)
 </details>
 
-   <div align="left">
+   <div align="center">
  <details>
- <summary> ☆ LIKES ─────────────────────────────────────────────────────── </summary>
+ <summary> ☆ LIKES  </summary>
 
 **TV** - the monkees , square pegs , the princess bride , monty python & the holy grail , twin peaks , rockula , horrible histories , ghosts , psych , the shining , doctor who , house m.d. , cabaret , pee-wee , ferris bueller's day off , the simpsons , love bites , anything marvel related but mostly the ant man movies , + much more
 
