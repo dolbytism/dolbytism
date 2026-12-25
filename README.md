@@ -1,4 +1,4 @@
-<img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0778.png" alt="Alt Text" width="1000" height="500">
+<img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0778.png" alt="Alt Text" width="1000" height="300">
 
  <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0777.png" alt="Alt Text" width="300" height="300" align="left"> 
 
