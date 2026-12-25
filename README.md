@@ -1,6 +1,6 @@
 <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0757.gif" alt="Alt Text" width="1000" height="10">
 
- <img src="https://64.media.tumblr.com/9f2533ed366163bf7f15f2174fe0147b/30acd1feb088a75a-b9/s540x810/7da775d17056ef559ac59e80322ec3fef09410b3.gifv" alt="Alt Text" width="210" height="210" align="left"> 
+ <img src="https://file.garden/aQQ52tu1HUTqTFfR/IMG_0777.png" alt="Alt Text" width="210" height="210" align="left"> 
 
  ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=dolbytism.READMEm&left_color=red&right_color=grey)
       
