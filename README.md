@@ -11,7 +11,7 @@
 
 
 
-[strawpage](https://dolby.straw.page) 　[discord](https://discord.com/users/931725601931427911) 　[atabook](https://dolbytism.atabook.org)
+[my new strawpage](https://quantumania.straw.page) 　[discord](https://discord.com/users/931725601931427911) 　[atabook](https://dolbytism.atabook.org)
 
  <p align="center">
 <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/331b66d36607ed9e50387b83c33c0237/f9a070a222ea603e-3d/s100x200/374e15ad6b7634efae834f4284690f5041e95248.pnj" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/d840426815e9844a09667d03577b09f1/40a5f2f6c73ca09f-fb/s100x200/88bfdf552c2ca4c5558219db04ef03c350fef998.pnj" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/a4597b697f4556a7a857a626cebc00e1/f5903f64f77f2c85-05/s250x400/3938d0a1a18eb63af59ec4f7aaaac9d805e23e6d.pnj" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/6bad03389a5205e495ae96ab7dac3748/f920c5247e70e686-80/s100x200/8a9295b89224a00444883831a6daa666728ad86f.gifv" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/7dd6f99bd6ab71c78777d0d7a04fef48/0d610d849dbc691b-3d/s100x200/1696dd01cf6c38d9954353faae96514f76c51c98.pnj" /> <img width="130" height="70" alt="image" src="https://64.media.tumblr.com/d139c45fcf52db9535cca0d08838c8df/9d011c97ebe1bb3f-5e/s100x200/15e6aa6b4a5b68c14103e6b1da009ddc39101e46.pnj" />
